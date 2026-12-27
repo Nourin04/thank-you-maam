@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You Ma'am - Interactive Web Textbook</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body class="light-theme">
+
+    <!-- Sticky Navigation & Header -->
+    <header class="sticky-header">
+        <div class="header-container">
+            <div class="header-info">
+                <span class="chapter-badge">Standard VIII • UNIT IV</span>
+                <h1 class="header-title">Thank You Ma'am</h1>
+                <span class="header-author">by Langston Hughes</span>
+            </div>
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark mode">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="4.22" x2="19.78" y2="5.64"></line>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Scroll Progress Bar -->
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+    </header>
+
+    <!-- Reading Layout -->
+    <main class="reading-container">
+        <article class="textbook-article">
+            <!-- Chapter Title & Intro -->
+            <div class="article-hero">
+                <h1 class="article-title">Thank You Ma'am</h1>
+                <p class="article-subtitle">A touching story about togetherness, empathy, and second chances</p>
+                <div class="author-meta">
+                    <span class="author-name">Langston Hughes</span>
+                </div>
+            </div>
+
+            <!-- Reading Section -->
+            <section class="chapter-content" id="chapter-reading-area">
+
+                <!-- PAGE 119 CONTENT -->
+                <div class="original-page" data-page="119">
+                    <p class="paragraph dropcap">
+                        She was a large woman with a large purse that had everything in it but* hammer and nails. It had a long strap, and she carried it slung across her shoulder. It was about eleven o’clock at night, and she was walking alone, when a boy ran up behind her and tried to snatch her purse. The strap broke, but the boy lost his balance and fell on his back on the sidewalk. The large woman simply turned around, reached down, picked the boy up by his shirt front, and shook him until his teeth rattled.
+                    </p>
+                    <p class="paragraph">
+                        After that the woman said, “Pick up my pocketbook*, boy, and give it here.” She still held him. But she bent down enough to permit him to stoop and pick up her purse. Then she said, “Now ain't you ashamed of yourself?”
+                    </p>
+                    <p class="paragraph">
+                        Firmly gripped by his shirt front, the boy said, “Yes'm.”
+                    </p>
+                    <p class="paragraph">
+                        The woman said, “What did you want to do it for?” The boy said, “I didn’t aim to.”
+                    </p>
+                    <p class="paragraph">
+                        She said, “You, a lie!”
+                    </p>
+
+                    <div class="footnotes-box">
+                        <p><strong>*but:</strong> except for</p>
+                        <p><strong>*pocketbook:</strong> purse (US English)</p>
+                    </div>
+                </div>
+
+                <!-- Page Divider 119 -> 120 -->
+                <div class="page-divider" data-page="120"><span>Original Page 120</span></div>
+
+                <!-- PAGE 120 CONTENT -->
+                <div class="original-page" data-page="120">
+                    <p class="paragraph">
+                        By that time two or three people passed, stopped, turned to look, and some stood watching.
+                    </p>
+                    <p class="paragraph">
+                        “If I turn you loose, will you run?” asked the woman.
+                    </p>
+                    <p class="paragraph">
+                        “Yes’m,” said the boy.
+                    </p>
+                    <p class="paragraph">
+                        “Then I won’t turn you loose,” said the woman. She did not release him.
+                    </p>
+                    <p class="paragraph">
+                        “I’m very sorry, lady, I’m sorry,” whispered the boy.
+                    </p>
+                    <p class="paragraph">
+                        “Um-hum! And your face is dirty. I got a great mind to wash your face for you. Ain’t you got nobody home to tell you to wash your face?”
+                    </p>
+                    <p class="paragraph">
+                        “No’m,” said the boy.
+                    </p>
+                    <p class="paragraph">
+                        “Then it will get washed this evening,” said the large woman starting up the street, dragging the frightened boy behind her. He looked as if he were fourteen or fifteen, in tennis shoes and blue jeans.
+                    </p>
+                    <p class="paragraph">
+                        The woman said, “You ought to be my son. I would teach you right from wrong. Least I can do right now is to wash your face. Are you hungry?”
+                    </p>
+                    <p class="paragraph">
+                        “No’m,” said the being dragged boy. “I just want you to turn me loose.”
+                    </p>
+                    <p class="paragraph">
+                        “Was I bothering you when I turned that corner?” asked the woman. “No’m.”
+                    </p>
+                    <p class="paragraph">
+                        “But you put yourself in contact with me,” said the woman. “If you think that that contact is not going to last awhile, you’re wrong. When I get through with you, sir, you are going to remember Mrs Luella Bates Washington Jones.”
+                    </p>
+                    <p class="paragraph">
+                        Sweat popped out on the boy’s face and he began to struggle. Mrs Jones stopped, jerked him around in front of her, put a half-nelson* about his neck, and continued to drag him up the street.
+                    </p>
+
+                    <div class="footnotes-box">
+                        <p><strong>*half-nelson:</strong> a wrestling hold</p>
+                    </div>
+                </div>
+
+                <!-- Page Divider 120 -> 121 -->
+                <div class="page-divider" data-page="121"><span>Original Page 121</span></div>
+
+                <!-- PAGE 121 CONTENT -->
+                <div class="original-page" data-page="121">
+                    <p class="paragraph">
+                        When she got to her door, she dragged the boy inside, down a hall, and into a large room at the rear of the house. She switched on the light and left the door open. The boy could hear other roomers laughing and talking in the large house. Some of their doors were open, too, so he knew he and the woman were not alone.
+                    </p>
+                    <p class="paragraph">
+                        The woman still had him by the neck in the middle of her room. She said, “What is your name?”
+                    </p>
+                    <p class="paragraph">
+                        “Roger,” answered the boy.
+                    </p>
+                    <p class="paragraph">
+                        “Then, Roger, you go to that sink and wash your face,” said the woman, whereupon she turned him loose—at last. Roger looked at the door—looked at the woman—looked at the door—and went to the sink.
+                    </p>
+                    <p class="paragraph">
+                        “Let the water run until it gets warm,” she said. “Here’s a clean towel.”
+                    </p>
+                    <p class="paragraph">
+                        “You gonna take me to jail?” asked the boy, bending over the sink.
+                    </p>
+                    <p class="paragraph">
+                        “Not with that face, I would not take you nowhere,” said the woman.
+                    </p>
+                    <p class="paragraph">
+                        “Here I am trying to get home to cook me a bite to eat and you snatch my pocketbook! Maybe, you ain’t been to your supper either, late as it be. Have you?”
+                    </p>
+                    <p class="paragraph">
+                        “There’s nobody home at my house,” said the boy.
+                    </p>
+                    <p class="paragraph">
+                        “Then we’ll eat,” said the woman, “I believe you’re hungry—or been hungry—to try to snatch my pocketbook.”
+                    </p>
+                    <p class="paragraph">
+                        “I wanted a pair of blue suede* shoes,” said the boy.
+                    </p>
+                    <p class="paragraph">
+                        “Well, you didn’t have to snatch my pocketbook to get some suede shoes,” said Mrs Luella Bates Washington Jones. “You could of asked me.”
+                    </p>
+                    <p class="paragraph">
+                        “Ma'am?”
+                    </p>
+                    <p class="paragraph">
+                        The water dripping from his face, the boy looked at her. There was a long pause. A very long pause. After he had dried his face and not knowing what else to do dried it again, the boy turned around, wondering what next.
+                    </p>
+
+                    <div class="footnotes-box">
+                        <p><strong>*suede (pronounced 'swayed'):</strong> leather that is slightly rough to touch and not shiny</p>
+                    </div>
+                </div>
+
+                <!-- Page Divider 121 -> 122 -->
+                <div class="page-divider" data-page="122"><span>Original Page 122</span></div>
+
+                <!-- PAGE 122 CONTENT -->
+                <div class="original-page" data-page="122">
+                    <p class="paragraph">
+                        The door was open. He could make a dash for it down the hall. He could run, run, run, run, run!
+                    </p>
+                    <p class="paragraph">
+                        The woman was sitting on the day-bed. After a while she said, “I were young once and I wanted things I could not get.”
+                    </p>
+                    <p class="paragraph">
+                        There was another long pause. The boy’s mouth opened. Then he frowned, but not knowing he frowned.
+                    </p>
+                    <p class="paragraph">
+                        The woman said, “Um-hum! You thought I was going to say <em>but</em>, didn’t you? You thought I was going to say, <em>but I didn’t snatch people’s pocketbooks.</em> Well, I wasn’t going to say that.” Pause. Silence. “I have done things, too, which I would not tell you, son—neither tell God, if he didn't already know. So, you set down while I fix us something to eat. You might run that comb through your hair so you will look presentable.”
+                    </p>
+                    <p class="paragraph">
+                        In another corner of the room behind a screen was a gas plate and an icebox. Mrs Jones got up and went behind the screen. The woman did not watch the boy to see if he was going to run now, nor did she watch her purse which she left behind her on the day-bed. But the boy took care to sit on the far side of the room where he thought she could easily see him out of the corner of her eye, if she wanted to. He did not trust the woman not to trust him. And he did not want to be mistrusted now.
+                    </p>
+                    <p class="paragraph">
+                        “Do you need somebody to go to the store,” asked the boy, “maybe to get some milk or something?”
+                    </p>
+                    <p class="paragraph-flow">
+                        “Don’t believe I do,” said the woman, “unless you just want sweet milk yourself. I was going to make cocoa
+                    </p>
+                </div>
+
+                <!-- Page Divider 122 -> 123 -->
+                <div class="page-divider" data-page="123"><span>Original Page 123</span></div>
+
+                <!-- PAGE 123 CONTENT -->
+                <div class="original-page" data-page="123">
+                    <p class="paragraph">
+                        out of this canned milk I got here.”
+                    </p>
+                    <p class="paragraph">
+                        “That will be fine,” said the boy.
+                    </p>
+                    <p class="paragraph">
+                        She heated some lima beans and ham she had in the icebox, made the cocoa, and set the table. The woman did not ask the boy anything about where he lived, or his folks, or anything else that would embarrass him. Instead, as they ate, she told him about her job in a hotel beauty-shop that stayed open late. Then she cut him a half of her ten-cent cake.
+                    </p>
+                    <p class="paragraph">
+                        “Eat some more, son,” she said.
+                    </p>
+                    <p class="paragraph">
+                        When they were finished eating she got up and said, “Now, here, take this ten dollars and buy yourself some blue suede shoes. And next time, do not make the mistake of latching onto my pocketbook nor nobody else’s—because shoes come by devilish like that will burn your feet. I got to get my rest now. But I wish you would behave yourself, son, from here on in.”
+                    </p>
+                    <p class="paragraph">
+                        She led him down the hall to the front door and opened it. “Goodnight! Behave yourself, boy!” she said, looking out into the street.
+                    </p>
+                    <p class="paragraph">
+                        The boy wanted to say something else other than “Thank you, ma'am” to Mrs Luella Bates Washington Jones, but he couldn’t do so as he turned and looked back at the large woman in the door. He barely managed to say “Thank you” before she shut the door. And he never saw her again.
+                    </p>
+
+                    <p class="excerpt-source">
+                        (Adapted)
+                    </p>
+                </div>
+            </section>
+
+            <!-- Biography / Author Card -->
+            <section class="author-section">
+                <hr class="section-divider">
+                <div class="author-card">
+                    <div class="author-details">
+                        <span class="author-card-badge">About the Author</span>
+                        <h2 class="author-card-title">Langston Hughes</h2>
+                        <span class="author-years">1902 – 1967</span>
+                        <p class="author-bio">
+                            <strong>Langston Hughes</strong> (1902–1967) was an American poet, novelist, playwright, social activist and columnist. Some of his notable works include <em>Shakespeare in Harlem</em>, <em>A New Song</em>, <em>Lament For Dark Peoples</em>, <em>Black Misery</em> and <em>Black Nativity</em>. Most of his poems can be found in <em>The Collected Poems of Langston Hughes</em> (1994).
+                        </p>
+                    </div>
+                </div>
+
+            </section>
+        </article>
+    </main>
+
+    <!-- Interactive Floating Tooltip Popup -->
+    <div id="term-popup" class="term-popup hidden" role="tooltip" aria-hidden="true">
+        <div class="popup-media">
+            <img id="popup-image" src="" alt="Term visualization" class="popup-img">
+            <div id="popup-fallback" class="popup-img-fallback hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+            </div>
+        </div>
+        <div class="popup-info">
+            <h4 id="popup-title" class="popup-title">Term Title</h4>
+            <div class="popup-meanings">
+                <div class="meaning-section">
+                    <span class="meaning-label">Dictionary Definition</span>
+                    <p id="popup-dict-desc" class="popup-desc">Standard dictionary meaning goes here.</p>
+                </div>
+                <div class="meaning-section">
+                    <span class="meaning-label">Chapter Context</span>
+                    <p id="popup-context-desc" class="popup-desc">Story context explanation goes here.</p>
+                </div>
+            </div>
+        </div>
+        <div class="popup-arrow"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="textbook-footer">
+        <p class="footer-text">&copy; 2026 Interactive Textbook Platform. Designed for modern immersive reading.</p>
+    </footer>
+
+    <script src="script.js?v=7"></script>
+</body>
+</html>
